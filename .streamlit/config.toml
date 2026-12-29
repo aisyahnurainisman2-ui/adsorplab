@@ -1,0 +1,7 @@
+# Tema warna AdsorpLab (tinggal ganti kode hex kalau mau warna lain)
+[theme]
+base = "light"
+primaryColor = "#0E7C86"
+backgroundColor = "#F4FBFC"
+secondaryBackgroundColor = "#D9F0F2"
+textColor = "#12313A"
